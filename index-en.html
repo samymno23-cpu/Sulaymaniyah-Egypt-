@@ -43,7 +43,7 @@
 
         footer { background-color: var(--primary-blue); color: #fff; text-align: center; padding: 40px 20px; margin-top: 50px; }
         @media (max-width: 768px) { #hero h1 { font-size: 2.2rem; } nav ul { display: none; } }
-    /* Redesign */ :root{--primary-blue:#203c2b;--accent-gold:#e2bd70;--olive-green:#496b36;--light-bg:#f6f5ee}body::before{display:none}header{background:#203c2b;gap:16px;flex-wrap:wrap}.logo img{max-height:76px}nav ul{gap:12px;flex-wrap:wrap}nav ul li{margin:0}#hero{background:linear-gradient(120deg,#132b1cdd,#24402399),url('2.jpg') center/cover;padding:clamp(65px,12vw,150px) 6%;margin-bottom:30px}#hero h2{color:white}#hero h1{font-size:clamp(2rem,5vw,3.7rem);line-height:1.4}.glass-panel{width:min(92%,1200px);padding:clamp(22px,5vw,55px);border:1px solid #e4e6da}.products-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}.cta{display:inline-block;background:#e2bd70;color:#203c2b;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:800;margin:10px}@media(max-width:768px){header{position:relative;justify-content:center}nav ul{display:flex;justify-content:center;gap:12px;font-size:.85rem}section h2{font-size:1.6rem}.map-container{height:280px}}.logo img{width:92px;height:92px;max-height:none;object-fit:contain;background:white;border:0;padding:4px;border-radius:12px}</style>
+    /* Redesign */ :root{--primary-blue:#203c2b;--accent-gold:#e2bd70;--olive-green:#496b36;--light-bg:#f6f5ee}body::before{display:none}header{background:#203c2b;gap:16px;flex-wrap:wrap}.logo img{max-height:76px}nav ul{gap:12px;flex-wrap:wrap}nav ul li{margin:0}#hero{background:linear-gradient(120deg,#132b1cdd,#24402399),url('2.jpg') center/cover;padding:clamp(65px,12vw,150px) 6%;margin-bottom:30px}#hero h2{color:white}#hero h1{font-size:clamp(2rem,5vw,3.7rem);line-height:1.4}.glass-panel{width:min(92%,1200px);padding:clamp(22px,5vw,55px);border:1px solid #e4e6da}.products-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}.cta{display:inline-block;background:#e2bd70;color:#203c2b;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:800;margin:10px}@media(max-width:768px){header{position:relative;justify-content:center}nav ul{display:flex;justify-content:center;gap:12px;font-size:.85rem}section h2{font-size:1.6rem}.map-container{height:280px}}.logo img{width:92px;height:92px;max-height:none;object-fit:contain;background:white;border:0;padding:4px;border-radius:12px}#quote-form{display:grid;gap:12px;max-width:650px;margin:auto}#quote-form label{display:grid;gap:5px}#quote-form input,#quote-form textarea{width:100%;padding:12px;border:1px solid #aab5a4;border-radius:8px;font:inherit}.cta{border:0;cursor:pointer}.floating-wa{position:fixed;bottom:18px;inset-inline-end:18px;z-index:1001;background:#176b40;color:white;padding:12px 18px;border-radius:28px;text-decoration:none}nav ul{display:flex!important}@media print{header,.floating-wa,#quote,#contact,#video-section,#hero,button{display:none!important}.glass-panel{box-shadow:none;break-inside:avoid}}</style>
 </head>
 <body>
 
@@ -64,12 +64,9 @@
         <h2>Sulaymaniyah Egypt for Food Industries</h2>
         <h1>Kings of Egyptian Olives for Global Markets</h1>
         <p>Premium Export Quality for Our Global Partners</p>
-    <a class="cta" href="#contact">Request a quote or samples</a></section>
+    <a class="cta" href="#quote">Request a quote or samples</a></section>
 
-    <section id="about" class="glass-panel" style="text-align: center;">
-        <h2>About Sulaymaniyah</h2>
-        <p>An industrial fortress specialized in pickling and exporting the finest types of Egyptian olives (Agizi, Taffahi, Picual, Manzanilla, Kalamata) from the heart of Wadi El Natrun.</p>
-    </section>
+    <section id="about" class="glass-panel"><h2>About us</h2><p>Egyptian producer, processor and exporter of table olives and olive oil based in Wadi El Natrun.</p></section>
 
     <section id="video-section" class="glass-panel">
         <h2 style="text-align: center;">Introductory Video</h2>
@@ -85,23 +82,9 @@
         <div id="product-container" class="products-grid"></div>
     </section>
 
-    <section class="glass-panel">
-        <h2>Oils & Pickles</h2>
-        <div class="products-grid">
-            <div class="product-card">
-                <img src="3.jpg" alt="Pickled Olives">
-                <h3>Premium Pickles</h3>
-                <a href="https://wa.me/201221663604" class="action-btn whatsapp-btn" target="_blank">Sales 1: +201221663604</a>
-            </div>
-            <div class="product-card">
-                <img src="4.jpg" alt="Olive Oil">
-                <h3>Extra Virgin Olive Oil</h3>
-                <a href="https://wa.me/201112243660" class="action-btn whatsapp-btn" target="_blank">Sales 2: +201112243660</a>
-            </div>
-        </div>
-    </section>
+    
 
-    <section id="contact" class="glass-panel" style="text-align: center;">
+    <section id="oil" class="glass-panel"><h2>Olive oil</h2><p>Extra virgin and virgin olive oil, 500 ml and 1 L glass bottles, bulk supply on request.</p></section><section id="packaging" class="glass-panel"><h2>Packaging & export</h2><p>250 g, 500 g and 1 kg retail packs; 2–5 kg foodservice packs. Commercial grades and export packaging by agreement.</p><p>We welcome inquiries from Arab markets, Brazil and Europe.</p><button class="cta" onclick="window.print()">Print or save catalogue as PDF</button></section><section id="quote" class="glass-panel"><h2>Request a quote or samples</h2><form id="quote-form"><label>Company<input name="company" required></label><label>Country<input name="country" required></label><label>Product, quantity and specifications<textarea name="details" required></textarea></label><button class="cta" type="submit">Send request via WhatsApp</button></form></section><section id="contact" class="glass-panel" style="text-align: center;">
         <h2>Contact Us</h2>
 <p><a href="https://wa.me/201091940551" class="action-btn whatsapp-btn" target="_blank" rel="noopener noreferrer">Sales WhatsApp: <bdi>01091940551</bdi></a></p>
         <p>Factory: Wadi El Natrun - El Alamein Road, Adala Entrance</p>
@@ -130,6 +113,6 @@
             document.getElementById('dynamic-qr').src = "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=" + currentUrl;
         };
     </script>
-    <script src="products.js"></script>
-</body>
+    <script src="products.js?v=20261216b"></script>
+<a class="floating-wa" href="https://wa.me/201091940551">Sales WhatsApp</a><script>document.getElementById('quote-form').addEventListener('submit',function(e){e.preventDefault();const d=new FormData(this);location.href='https://wa.me/201091940551?text='+encodeURIComponent([...d.entries()].map(([k,v])=>k+': '+v).join('\n'));});</script></body>
 </html>
