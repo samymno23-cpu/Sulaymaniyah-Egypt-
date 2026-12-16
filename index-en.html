@@ -43,7 +43,7 @@
 
         footer { background-color: var(--primary-blue); color: #fff; text-align: center; padding: 40px 20px; margin-top: 50px; }
         @media (max-width: 768px) { #hero h1 { font-size: 2.2rem; } nav ul { display: none; } }
-    </style>
+    /* Redesign */ :root{--primary-blue:#203c2b;--accent-gold:#e2bd70;--olive-green:#496b36;--light-bg:#f6f5ee}body::before{display:none}header{background:#203c2b;gap:16px;flex-wrap:wrap}.logo img{max-height:76px}nav ul{gap:12px;flex-wrap:wrap}nav ul li{margin:0}#hero{background:linear-gradient(120deg,#132b1cdd,#24402399),url('2.jpg') center/cover;padding:clamp(65px,12vw,150px) 6%;margin-bottom:30px}#hero h2{color:white}#hero h1{font-size:clamp(2rem,5vw,3.7rem);line-height:1.4}.glass-panel{width:min(92%,1200px);padding:clamp(22px,5vw,55px);border:1px solid #e4e6da}.products-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}.cta{display:inline-block;background:#e2bd70;color:#203c2b;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:800;margin:10px}@media(max-width:768px){header{position:relative;justify-content:center}nav ul{display:flex;justify-content:center;gap:12px;font-size:.85rem}section h2{font-size:1.6rem}.map-container{height:280px}}</style>
 </head>
 <body>
 
@@ -64,7 +64,7 @@
         <h2>Sulaymaniyah Egypt for Food Industries</h2>
         <h1>Kings of Egyptian Olives for Global Markets</h1>
         <p>Premium Export Quality for Our Global Partners</p>
-    </section>
+    <a class="cta" href="#contact">Request a quote or samples</a></section>
 
     <section id="about" class="glass-panel" style="text-align: center;">
         <h2>About Sulaymaniyah</h2>
@@ -74,7 +74,7 @@
     <section id="video-section" class="glass-panel">
         <h2 style="text-align: center;">Introductory Video</h2>
         <div class="video-wrapper">
-            <video width="100%" controls poster="3.jpg">
+            <video width="100%" controls preload="metadata" playsinline poster="3.jpg">
                 <source src="1770053768521.mp4" type="video/mp4">
             </video>
         </div>
