@@ -7,8 +7,8 @@ const oliveProducts = [
         features: ["حجم كبير", "قشرة رقيقة", "طعم دسم"]
     },
     {
-        name: "زيتون عزيزي",
-        englishName: "Azizi Olives",
+        name: "زيتون عجيزي",
+        englishName: "Agizi Olives",
         description: "صنف مصري أصيل، يشتهر بقدرته العالية على التحمل؛ لذا فهو صديق التخزين طويل الأمد وطعم لاذع ومميز.",
         features: ["قوام صلب", "تخزين طويل", "مقرمش"]
     },
